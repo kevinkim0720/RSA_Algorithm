@@ -1,4 +1,4 @@
-﻿#
+#
 # File:         main.s
 # Author:       Brian Nguyen and Ryan Rossman
 # Purpose:      Frontend user interface for the RSA Algorithm program.

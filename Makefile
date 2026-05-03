@@ -1,8 +1,8 @@
 #
 # File:         Makefile
 # Author:       Brian Nguyen and Ryan Rossman
-# Purpose:      Builds the RSA Algorithm project by assembling src/main.s and
-#               src/rsa_lib.s into object files and linking them into a single
+# Purpose:      Builds the RSA Algorithm project by assembling src/RSA.s and
+#               src/RSALib.s into object files and linking them into a single
 #               executable called 'program'. Automatically strips UTF-8 BOM and
 #               Windows carriage returns from .s files before assembling so the
 #               project builds cleanly on Linux after editing on Windows.
@@ -33,7 +33,7 @@ CFLAGS := -g -no-pie
 # ---- Files ----
 SRC_DIR := src
 TARGET  := program
-OBJS    := $(SRC_DIR)/main.o $(SRC_DIR)/rsa_lib.o
+OBJS    := $(SRC_DIR)/kkim215_4_RSA.o $(SRC_DIR)/kkim215_4_RSALib.o
 
 .PHONY: all run clean info
 
@@ -42,7 +42,7 @@ all: info $(TARGET)
 info:
 	@echo "Using CC = $(CC)"
 
-# Link main.o and rsa_lib.o into ./main
+# Link RSA.o and RSALib.o into ./RSA
 $(TARGET): $(OBJS)
 	$(CC) $(CFLAGS) -o $(TARGET) $(OBJS)
 

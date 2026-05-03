@@ -1,4 +1,4 @@
-﻿.global gcd
+.global gcd
 .global primeCheck
 .global calcTotient
 .global cpubexp
@@ -11,7 +11,7 @@
 
 #
 # Function Name:    gcd
-# Author:           Brian Nguyen
+# Author:           Brian Nguyen and Kevin Kim
 # Purpose:          Computes the greatest common divisor of two integers.
 #                   Used to verify that e and phi_n share no common factors (gcd == 1 means co-prime).
 # Input:            r0 = a (first integer)
@@ -42,7 +42,7 @@ gcd:
 
 #
 # Function Name:    mod
-# Author:           Brian Nguyen
+# Author:           Brian Nguyen and Kevin Kim
 # Purpose:          Computes the remainder of integer division using repeated subtraction.
 #                   Used internally by gcd, primeCheck, pow, cprivexp, and decrypt.
 # Input:            r0 = dividend
@@ -65,7 +65,7 @@ done_mod:
 
 #
 # Function Name:    primeCheck
-# Author:           Brian Nguyen
+# Author:           Brian Nguyen and Kevin Kim
 # Purpose:          Tests whether a given integer is prime using trial division
 #                   up to sqrt(n). Returns 1 if prime, 0 if not.
 # Input:            r0 = candidate integer to test
@@ -115,7 +115,7 @@ not_prime:
 
 #
 # Function Name:    calcTotient
-# Author:           Brian Nguyen
+# Author:           Brian Nguyen and Kevin Kim
 # Purpose:          Computes Euler's totient phi(n) = (p-1)(q-1).
 #                   Used during key generation to determine the valid range for e.
 # Input:            r0 = p (first prime)
